@@ -1,14 +1,12 @@
 # Hack your Environment. Hack the Map. Discover the invisible world. Fish for frequencies. Bluetooth beacon scavenger hunt. We aRScouts.
 
 ## In a nutshell
-
+<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.jpg" width="400" img align="right">
 Hack your environment. Discover and use the data available at your current location to create a map that can be used for indoor navigation. You can use all sensors available in your mobile phone to profile your current location, including (signal strength of) Wi-Fi access points, Bluetooth beacons, current compass heading, etc. When you have sufficiently trained your app, use it to guide a person from the lobby to the hotel bar.
 
-## Your challenge
-<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.jpg" width="400" img align="right">
 Everybody knows (and obviously uses) navigation by satellites. Satellite navigation nowadays works outdoors (like a charm), in urban environments (most of the time), indoors (almost never). In city centers, knowing the location of Wi-Fi access points now sometimes reduces the necessity for satellite reception. Adding more data can increase accuracy of your location information even further, e.g. the location of cellular base stations and other remarkable sights like NFC tags or Bluetooth beacons. Discovering the location of cellular base stations is actually not that hard with a regular cell phone and even easier with Rohde & Schwarz measurement receivers. Again, the task is more difficult in city centers (think of buildings reflecting radio waves) than it is in the open. Network providers, who want to make sure their customers have excellent coverage anywhere, rely on Rohde & Schwarz technology to fulfill that task. Since we can’t send you off to drive around in Munich hunting for cell towers, the challenge is about hunting Bluetooth beacons instead.
 
-## More details
+## Your challenge
 
 Around the conference area, we have placed several Bluetooth beacons that transmit their IDs continuously to everyone who cares to listen. After a long day discussing difficult topics, many MobiSys participants won’t want to speak any more but instead they look for relaxation and special places like the bar or the pool. Of course, you as a conference organizer want to help the participants to find these points of interest, but you don’t want to draw a detailed map of the location and all its wireless markers.
 
