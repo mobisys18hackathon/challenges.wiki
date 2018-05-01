@@ -2,10 +2,9 @@
 
 ## In a nutshell
 
+<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.jpg" width="150" img align="right">
 Build an information-centric cloud service to improve workers' safety (and save lives!) in harsh industrial IoTs.
 
-## Your challenge
-<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.jpg" width="150" img align="right">
 One of our current research efforts is to analyze the applicability of future Internet
 paradigm to the industrial IoT. One example for such a paradigm is information-centric
 networking (ICN). ICN shifts away from the host-centric paradigm and focuses on named
@@ -14,7 +13,8 @@ from location, application, storage, and means of transportation. ICN promises a
 quality of secure, reliable, and differentiated network services. However, up till now there
 are no ICN-powered cloud services available and we want to change this with your help!
 
-**Your mission** is to provide an ICN-powered cloud service based on AWS IoT for our gas
+## Your challenge
+Your mission is to provide an ICN-powered cloud service based on AWS IoT for our gas
 detector networks. Your solution consists of a gateway, which tunnels ICN messages
 between our sensor network and your own cloud service. The cloud service should
 monitor the live oxygen readings of the MSA XCell sensors in the network, making sure
