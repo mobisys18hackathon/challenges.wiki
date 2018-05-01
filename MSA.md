@@ -43,3 +43,5 @@ gas detectors to monitor gas levels and to alert co-workers locally in case of
 danger. Our portable gas detectors probe for various gases and are equipped with
 a wireless network interface, which send events to other devices and to our cloud service
 over a border router.
+
+* [[https://msasafety.com/]]
