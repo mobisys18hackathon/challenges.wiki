@@ -2,18 +2,23 @@
 ## Challenges of ACM MobiSys 2018 IoT Hackathon
 
 ### Ericsson
+Improve system-level interoperability within vessel and with other vessels.
 * Challenge: [Communication to leverage autonomous vessels](ericsson)
 * Company homepage: [[https://ericsson.com]]
 
 ### MHP Management- und IT-Beratung GmbH
+Obtain information and publish aggregated information about machines and production. 
 * Challenge: [Automated machine supply](mhp)
 * Company homepage: [[https://mhp.com]]
 
 ### MSA Safety
+Build an information-centric cloud service to improve workers' safety (and save lives!) in harsh industrial IoTs.
+
 * Challenge: [Information-centric Cloud Services for Safety in Industrial IoTs](msa)
 * Company homepage: [[https://msasafety.com/]]
 
 ### Rohde & Schwarz
+Discover and use the data available at your current location to create a map that can be used for indoor navigation.
 * Challenge: [Hack the Map](Rohde-&-Schwarz)
 * Company homepage: [[https://rohde-schwarz.com]]
 
