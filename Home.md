@@ -1,4 +1,3 @@
-Welcome to the Challenges wiki!
 
 ## Challenges
 
