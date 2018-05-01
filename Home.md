@@ -1,5 +1,5 @@
 
-## Challenges
+## Challenges of ACM MobiSys 2018 IoT Hackathon
 
 ### Ericsson
 * Challenge: [Communication to leverage autonomous vessels](ericsson)
