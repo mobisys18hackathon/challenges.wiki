@@ -2,7 +2,7 @@
 
 ## In a nutshell
 
-<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.jpg" width="150" img align="right">
+<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" width="150" img align="right">
 Build an information-centric cloud service to improve workers' safety (and save lives!) in harsh industrial IoTs.
 
 One of our current research efforts is to analyze the applicability of future Internet
