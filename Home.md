@@ -18,7 +18,7 @@
 * Company homepage: [[https://rohde-schwarz.com]]
 
 ### Your opportunity to get in contact with
-| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="80">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="80"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="80"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="80"> |
+| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="70">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="70"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="70"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="70"> |
 | :---:  | :---:  |  :---:  | :---:  |
 
 &nbsp;
