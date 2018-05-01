@@ -15,5 +15,5 @@ Welcome to the Challenges wiki!
 * Company homepage: [[https://msasafety.com/]]
 
 ### Rohde & Schwarz
-* Challenge: [Hack the Map](rs)
+* Challenge: [Hack the Map](Rohde-&-Schwarz)
 * Company homepage: [[https://rohde-schwarz.com]]
