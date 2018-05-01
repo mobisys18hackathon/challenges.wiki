@@ -1,1 +1,19 @@
 Welcome to the Challenges wiki!
+
+## Challenges
+
+### Ericsson
+* Challenge: [Communication to leverage autonomous vessels](ericsson)
+* Company homepage: [[https://ericsson.com]]
+
+### MSA Safety
+* Challenge: [Information-centric Cloud Services for Safety in Industrial IoTs](msa)
+* Company homepage: [[https://msasafety.com/]]
+
+### MHP Management- und IT-Beratung GmbH
+* Challenge: [Automated machine supply](mhp)
+* Company homepage: [[https://mhp.com]]
+
+### Rohde & Schwarz
+* Challenge: [Hack the Map](rs)
+* Company homepage: [[https://rohde-schwarz.com]]
