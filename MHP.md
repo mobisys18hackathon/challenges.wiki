@@ -25,16 +25,5 @@ We will setup a machine supply area with RFID readers to check if the machine ca
 - RFID
 - Web API
 
-## About MSA
-
-MSA Safety is the global leader in the development, manufacture and supply of safety
-products that protect people and industrial infrastructures. Our products are used by
-workers around the world in a broad range of markets, including the oil, gas and
-petrochemical industry, the fire service, the construction industry, or mining. These work
-environments are often considered hazardous and dangerous events may occur any time
-and include exposure to toxic or combustible gases, oxygen depletion in confined
-spaces, gas leaks or sudden outbursts of fire. Workers have to wear low power batteryoperated
-gas detectors to monitor gas levels and to alert co-workers locally in case of
-danger. Our portable gas detectors probe for various gases and are equipped with
-a wireless network interface, which send events to other devices and to our cloud service
-over a border router.
+## About MHP
+- [[https://mhp.com]]
