@@ -41,8 +41,8 @@ TBA
 | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-callstats.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  |
 | :---:  | :---:  | :---:  |
 
-| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
-| :---:  | :---:  | :---:  |
+| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-riot.png" height="50"> |
+| :---:  | :---:  | :---:  |  :---:  |
 
 
 ## Application process
