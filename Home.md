@@ -31,4 +31,35 @@ Discover and use the data available at your current location to create a map tha
 | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
 | :---:  | :---:  | :---:  | :---:  | :---:  |
 
-&nbsp;
+
+## Application process
+
+1. Identify a challenge that you would like to work on.
+
+1. Register and upload your application via
+[[https://mobisys18hackathon.hotcrp.com/]]
+   1. Select "New Submission"
+   1. In the field "Title" enter your name
+   1. Select one or multiple challenges
+   1. Enter a brief motivation text, upload your CV, and fill out the remaining fields
+
+
+## Dates
+
+* Application submission:  May 11, 2018
+* Notification: May 18, 2018
+* Hackathon: June 10-11, 2018
+
+## Venue
+
+* Sheraton hotel at Munich Arabella park
+
+
+## Organizing committee
+* Patrick Holl, Technische Unviersität München
+* Thomas Schmidt, HAW Hamburg
+* Matthias Wählisch, Freie Universität Berlin
+
+## Contact
+* [hackathon-mobisys2018@cm.in.tum.de](mailto:hackathon-mobisys2018@cm.in.tum.de)
+
