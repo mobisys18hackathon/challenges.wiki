@@ -1,4 +1,4 @@
-* [Challenges](challenges)
+* [Challenges](https://github.com/mobisys18hackathon/challenges/wiki)
   * [ARM](ARM)
   * [Ericsson](ericsson)
   * [MHP](mhp)
