@@ -1,6 +1,6 @@
 # Making Internet of Things Security Efficient with DTLS Connection IDs
 
-## In a nutshell
+## Background
 
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" width="150" img align="right">
 TLS and DTLS are widely deployed security protocols. With the increasing number of security vulnerabilities found with Internet of Things (IoT) devices TLS / DTLS are now frequently incorporated into those devices. When used incorrectly, TLS/DTLS can be inefficient.
