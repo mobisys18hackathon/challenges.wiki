@@ -1,6 +1,6 @@
 # Hack the Map
 
-## In a nutshell
+## Background
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.jpg" width="400" img align="right">
 Hack your environment. Discover and use the data available at your current location to create a map that can be used for indoor navigation. You can use all sensors available in your mobile phone to profile your current location, including (signal strength of) Wi-Fi access points, Bluetooth beacons, current compass heading, etc. When you have sufficiently trained your app, use it to guide a person from the lobby to the hotel bar.
 
