@@ -1,6 +1,11 @@
 
 ## Challenges of ACM MobiSys 2018 IoT Hackathon
 
+### ARM
+Work on extensions for making a DTLS library, namely Mbed TLS, more efficient by extending it with the so-called Connection ID extension.
+* Challenge: [Making Internet of Things Security Efficient with DTLS Connection IDs](ARM)
+* Company homepage: [[https://ericsson.com]]
+
 ### Ericsson
 Improve system-level interoperability within vessel and with other vessels.
 * Challenge: [Communication to leverage autonomous vessels](ericsson)
