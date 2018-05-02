@@ -32,6 +32,11 @@ Discover and use the data available at your current location to create a map tha
 * Challenge: [Hack the Map](Rohde-&-Schwarz)
 * Company homepage: [[https://rohde-schwarz.com]]
 
+### RIOT
+TBA
+* Challenge: [TBA](riot)
+* Homepage: [[https://riot-os.org]]
+
 ### Your opportunity to get in contact with
 | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-callstats.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  |
 | :---:  | :---:  | :---:  |
