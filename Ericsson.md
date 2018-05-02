@@ -98,7 +98,7 @@ interoperability is needed  within the data.
     digital twins to publish their location in the cloud and see which vessels
     the most potential ones would be to communicate.
  
-*  Web of Things: Semantic interoperability [1]
+*  Web of Things: Semantic interoperability
  
 *  Digital twin data synchronization. Digital twin may acquire data directly
     from the vessel or from digital twin peers. One task could be to keep the
