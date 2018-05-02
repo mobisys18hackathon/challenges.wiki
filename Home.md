@@ -45,7 +45,7 @@ Discover and use the data available at your current location to create a map tha
 
 ## Venue
 
-* Sheraton hotel at Munich Arabella park
+* [Sheraton hotel at Munich Arabella park](https://www.sigmobile.org/mobisys/2018/venue/)
 
 
 ## Organizing committee
