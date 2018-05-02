@@ -1,4 +1,4 @@
-# Hack your Environment. Hack the Map. Discover the invisible world. Fish for frequencies. Bluetooth beacon scavenger hunt. We aRScouts.
+# Hack the Map
 
 ## In a nutshell
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.jpg" width="400" img align="right">
