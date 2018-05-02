@@ -7,7 +7,7 @@ Work on extensions for making Mbed TLS more efficient.
 * Company homepage: [[https://www.mbed.com/]]
 
 ### Ericsson
-Improve system-level interoperability within vessel and with other vessels.
+Enabling data exchange in connectivity restricted environments focusing in maritime industry
 * Challenge: [Communication to leverage autonomous vessels](ericsson)
 * Company homepage: [[https://ericsson.com]]
 
