@@ -1,6 +1,6 @@
 # Identify poor video quality in large scale home monitoring systems
 
-## In a nutshell
+## Background
 
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-callstats.png" width="200" img align="right">
 At first glance, WebRTC and IoT may not seem to have much in common at all, other
@@ -64,6 +64,12 @@ The three challenges described above are examples of problems that need to be ad
 successful home security products. There are many others beyond this. We aim to make this
 **hackathon challenge open-ended**. If a team is able to identify different challenges of similar
 complexity within this domain, we are open to them working on it.
+
+### To summarize
+The challenge is to build a simple WebRTC-based monitoring system for a home monitoring service that analyses video measurement data coming from a large number of camera devices and detects in the real-time quality issues without looking at the actual video content. To build such a system, the team must:
+- analyze video measurement data metrics,
+- identify subset of metrics that are useful for detecting quality issues,
+- design a protocol for monitoring video measurement data, so that it does not compete for bandwidth with video monitoring. 
 
 ### What we offer
 In order for us to complete these challenges, callstats.io provides the following tools:
