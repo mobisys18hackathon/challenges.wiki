@@ -1,6 +1,6 @@
 # Information-centric Cloud Services for Safety in Industrial IoTs
 
-## In a nutshell
+## Background
 
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" width="150" img align="right">
 Build an information-centric cloud service to improve workers' safety (and save lives!) in harsh industrial IoTs.
