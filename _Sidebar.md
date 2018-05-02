@@ -6,3 +6,8 @@
   * [Rohde & Schwarz](https://github.com/mobisys18hackathon/challenges/wiki/Rohde-&-Schwarz)
 * [Submit application](https://mobisys18hackathon.hotcrp.com)
 * [ACM MobiSys 2018](https://www.sigmobile.org/mobisys/2018/)
+
+**Important dates:**
+* Application submission:  May 11, 2018
+* Notification: May 18, 2018
+* Hackathon: June 10-11, 2018
