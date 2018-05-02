@@ -1,4 +1,4 @@
-# Enabling data exchange in connectivity restricted environments focusing in maritime industry
+# Communication in maritime industry
 
 ## In a nutshell
 
@@ -40,6 +40,9 @@ gathering information of the data in coordinated manner to either centralized or
 distributed location.
 
 ## Your challenge
+Your challenge is to enable data exchange in connectivity restricted environments focusing on maritime industry.
+This includes several aspects to solve. Note that the description below may serve as a guidance. We don’t want to limit your creativity to find a solution to the whole picture and we will be happy with partial solutions to some of the issues presented.
+
 ### Multi-system data coordination within one Vessel
 For instance, multiple systems are gathering information about the weather
 conditions and trying to send the information to centralized location (private
