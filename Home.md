@@ -6,6 +6,11 @@ Work on extensions for making Mbed TLS more efficient.
 * Challenge: [Making Internet of Things Security Efficient with DTLS Connection IDs](ARM)
 * Company homepage: [[https://www.mbed.com/]]
 
+### callstats.io
+Build a simple WebRTC-based monitoring system for a home monitoring service. 
+* Challenge: [Identify poor video quality in large scale home monitoring systems](callstats)
+* Company homepage: [[https://callstats.io]]
+
 ### Ericsson
 Enabling data exchange in connectivity restricted environments focusing in maritime industry.
 * Challenge: [Communication in maritime industry](ericsson)
@@ -28,8 +33,8 @@ Discover and use the data available at your current location to create a map tha
 * Company homepage: [[https://rohde-schwarz.com]]
 
 ### Your opportunity to get in contact with
-| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
-| :---:  | :---:  | :---:  | :---:  | :---:  |
+| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-callstats.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
+| :---:  | :---:  | :---:  | :---:  | :---:  | :---:  |
 
 
 ## Application process
