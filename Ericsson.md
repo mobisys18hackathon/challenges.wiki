@@ -1,6 +1,6 @@
 # Communication in maritime industry
 
-## In a nutshell
+## Background
 
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" width="150" img align="right">
 The maritime industry is an old and very traditional business that has not
