@@ -8,7 +8,7 @@ Work on extensions for making Mbed TLS more efficient.
 
 ### Ericsson
 Enabling data exchange in connectivity restricted environments focusing in maritime industry.
-* Challenge: [Communication to leverage autonomous vessels](ericsson)
+* Challenge: [Communication in maritime industry](ericsson)
 * Company homepage: [[https://ericsson.com]]
 
 ### MHP Management- und IT-Beratung GmbH
