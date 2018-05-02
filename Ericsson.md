@@ -1,4 +1,4 @@
-# Information-centric Cloud Services for Safety in Industrial IoTs
+# Enabling data exchange in connectivity restricted environments focusing in maritime industry
 
 ## In a nutshell
 
