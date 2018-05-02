@@ -2,9 +2,9 @@
 ## Challenges of ACM MobiSys 2018 IoT Hackathon
 
 ### ARM
-Work on extensions for making a DTLS library, namely Mbed TLS, more efficient by extending it with the so-called Connection ID extension.
+Work on extensions for making Mbed TLS more efficient.
 * Challenge: [Making Internet of Things Security Efficient with DTLS Connection IDs](ARM)
-* Company homepage: [[https://ericsson.com]]
+* Company homepage: [[https://www.mbed.com/]]
 
 ### Ericsson
 Improve system-level interoperability within vessel and with other vessels.
@@ -28,7 +28,7 @@ Discover and use the data available at your current location to create a map tha
 * Company homepage: [[https://rohde-schwarz.com]]
 
 ### Your opportunity to get in contact with
-| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="70">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="70"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="70"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="70"> |
-| :---:  | :---:  |  :---:  | :---:  |
+| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
+| :---:  | :---:  | :---:  | :---:  | :---:  |
 
 &nbsp;
