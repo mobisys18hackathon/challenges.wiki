@@ -1,6 +1,6 @@
 # Automated machine supply
 
-## In a nutshell
+## Background
 
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" width="150" img align="right">
 It is very often required to develop an IoT solution from the scratch. A company wants to implement IoT in their already existing IT environment. Therefore, it is necessary to aggregate data from existing machines and sensors with environmental data from new sensors. That’s why we start with easy to use devices and an established IoT platform in order to not reinvent the wheel again and again.
