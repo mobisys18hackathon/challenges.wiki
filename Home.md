@@ -82,6 +82,20 @@ Build a complete ecosystem for the Internet of Things.
    1. Select one or multiple challenges
    1. Enter a brief motivation text, upload your CV, and fill out the remaining fields
 
+## Dates
+
+* Application submission:  May 11, 2018
+* Notification: May 18, 2018
+* Hackathon: June 10-11, 2018
+
+
+## Tentative Schedule
+
+* June 9 (evening): Informal get-together
+* June 10: Hacking
+* June 11: Hacking
+* June 11 (evening): Awards at BMW Museum
+
 ## Venue
 
 * [Sheraton hotel at Munich Arabella park](https://www.sigmobile.org/mobisys/2018/venue/)
