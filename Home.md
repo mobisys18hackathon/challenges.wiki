@@ -22,8 +22,7 @@ and evaluation of mobile computing and wireless systems, applications,
 and services.
 
 In case of questions, don't hesitate to contact the organizers via
-[hackathon-mobisys2018@cm.in.tum.de](mailto:hackathon-mobisys2018@cm.in.tum.d
-e)
+[hackathon-mobisys2018@cm.in.tum.de](mailto:hackathon-mobisys2018@cm.in.tum.de).
 
 
 
