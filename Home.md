@@ -24,6 +24,12 @@ and services.
 In case of questions, don't hesitate to contact the organizers via
 [hackathon-mobisys2018@cm.in.tum.de](mailto:hackathon-mobisys2018@cm.in.tum.de).
 
+### Your opportunity to get in contact with
+| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-callstats.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  |
+| :---:  | :---:  | :---:  |
+
+| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-riot.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
+| :---:  | :---:  | :---:  |  :---:  |
 
 
 ## Challenges of ACM MobiSys 2018 IoT Hackathon
@@ -63,13 +69,6 @@ Discover and use the data available at your current location to create a map tha
 Build a complete ecosystem for the Internet of Things.
 * Challenge: [From little sensors to huge clouds](riot)
 * Homepage: [[https://riot-os.org]]
-
-### Your opportunity to get in contact with
-| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-callstats.png" height="45"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-ericsson.png" height="50">  |
-| :---:  | :---:  | :---:  |
-
-| <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-mhp.jpg" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-msa.png" height="50">  | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-riot.png" height="50"> | <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-RS-rgb.png" height="50"> |
-| :---:  | :---:  | :---:  |  :---:  |
 
 
 ## Application process
