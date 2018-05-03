@@ -1,6 +1,6 @@
 # Call for Participation
 
-You like practical challenges? You are keen on coding for mobile systems
+You like [practical challenges](#your-opportunity-to-get-in-contact-with)? You are keen on coding for mobile systems
 and developing of applications and services? You want to get in close
 contact with top-notch companies in the field of the Internet of Things?
 Then, you should consider the IoT Hackathon in Munich, Germany on June
