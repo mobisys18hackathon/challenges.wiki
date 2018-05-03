@@ -33,8 +33,8 @@ Discover and use the data available at your current location to create a map tha
 * Company homepage: [[https://rohde-schwarz.com]]
 
 ### RIOT
-TBA
-* Challenge: [TBA](riot)
+Build a complete ecosystem for the Internet of Things.
+* Challenge: [From little sensors to huge clouds](riot)
 * Homepage: [[https://riot-os.org]]
 
 ### Your opportunity to get in contact with
