@@ -14,7 +14,7 @@ and maybe meet potential employers. Any student (under-graduates and
 graduates, junior and senior PhDs) can participate. During the
 hackathon, representatives of the companies will be on site.
 
-Participation in IoT Hackathon is free-of-charge but you must apply ([details below](#application-process)).
+Participation in IoT Hackathon is free of charge but you must apply ([details below](#application-process)).
 
 The IoT Hackathon will be held in conjunction with [ACM MobiSys 2018](https://www.sigmobile.org/mobisys/2018/), the
 ACM SIGMOBILE premier conference for the design, implementation, usage,
