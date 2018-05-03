@@ -16,7 +16,7 @@ hackathon, representatives of the companies will be on site.
 
 To participate in the IoT Hackathon, you must apply (details below).
 
-The IoT Hackathon will be held in conjunction with ACM MobiSys 2018, the
+The IoT Hackathon will be held in conjunction with [ACM MobiSys 2018](https://www.sigmobile.org/mobisys/2018/), the
 ACM SIGMOBILE premier conference for the design, implementation, usage,
 and evaluation of mobile computing and wireless systems, applications,
 and services.
