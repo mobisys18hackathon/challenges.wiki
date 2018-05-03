@@ -1,4 +1,4 @@
-* [Challenges](https://github.com/mobisys18hackathon/challenges/wiki)
+* [Challenges](#your-opportunity-to-get-in-contact-with)
   * [ARM](ARM)
   * [callstats.io](callstats)
   * [Ericsson](ericsson)
