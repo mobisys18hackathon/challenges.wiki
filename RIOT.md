@@ -26,6 +26,8 @@ Further information
 * [[https://github.com/RIOT-OS/RIOT/wiki]]
 * [[https://riot-apps.net/]]
 
+**In case of questions:** [Cenk Gündogan](mailto:cenk.guendogan@haw-hamburg.de)
+
 # About RIOT
 
 * [[https://riot-os.org/]]
