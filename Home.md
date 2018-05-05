@@ -86,10 +86,11 @@ Build a complete ecosystem for the Internet of Things.
 
 ## Dates
 
-* Application submission:  May 11, 2018
-* Notification: May 18, 2018
+* Application submission:  ~May 11, 2018~ May 20, 2018
+* Notification: ~May 18, 2018~ May 26, 2018
 * Hackathon: June 10-11, 2018
 
+Note that we extended the deadlines as we expect additional companies to join the Hackathon.
 
 ## Tentative Schedule
 
