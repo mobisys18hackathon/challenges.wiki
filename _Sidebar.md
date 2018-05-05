@@ -10,6 +10,6 @@
 * [ACM MobiSys 2018](https://www.sigmobile.org/mobisys/2018/)
 
 **Important dates:**
-* Application:  May 11, 2018
-* Notification: May 18, 2018
+* Application:  May 20, 2018
+* Notification: May 26, 2018
 * Hackathon: June 10-11, 2018
