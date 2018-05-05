@@ -59,6 +59,7 @@ Build an information-centric cloud service to improve workers' safety (and save 
 
 * Challenge: [Information-centric Cloud Services for Safety in Industrial IoTs](msa)
 * Company homepage: [[https://msasafety.com/]]
+* In case of questions: [Michael Frey](mailto:Michael.Frey@MSAsafety.com)
 
 ### Rohde & Schwarz
 Discover and use the data available at your current location to create a map that can be used for indoor navigation.
@@ -69,6 +70,7 @@ Discover and use the data available at your current location to create a map tha
 Build a complete ecosystem for the Internet of Things.
 * Challenge: [From little sensors to huge clouds](riot)
 * Homepage: [[https://riot-os.org]]
+* In case of questions: [Cenk Gündogan](mailto:cenk.guendogan@haw-hamburg.de)
 
 
 ## Application process
