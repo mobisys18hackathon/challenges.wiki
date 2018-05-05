@@ -1,4 +1,4 @@
-* [Challenges](#your-opportunity-to-get-in-contact-with)
+* [Challenges](wiki#your-opportunity-to-get-in-contact-with)
   * [ARM](ARM)
   * [callstats.io](callstats)
   * [Ericsson](ericsson)
