@@ -30,6 +30,8 @@ We encourage all intergalactic life forms to apply for this project! You don't n
 wizard in Python, JavaScript, and/or MQTT to complete this challenge! Don't worry; you
 can learn everything necessary along the hackathon!
 
+**In case of questions:** [Michael Frey](mailto:Michael.Frey@MSAsafety.com)
+
 ## About MSA
 
 MSA Safety is the global leader in the development, manufacture and supply of safety
