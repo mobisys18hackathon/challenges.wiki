@@ -18,6 +18,10 @@ The relevant resources can be found at:
 
 ### Tools and hardware used
 
+<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/k64f.png" width="175" img align="right">
+
+<img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/keil-logo.png" width="175" img align="right">
+
 We will use the Arm-enabled developer board FRDM-K64F. 
 * [[https://os.mbed.com/platforms/FRDM-K64F/]]
 
@@ -26,6 +30,7 @@ We will also use the professional development environment, Arm Keil uVision 5.
 
 For those who prefer different development environments, we also offer Mbed CLI, the Mbed Online Compiler, and Mbed Studio. 
 * [[https://os.mbed.com/docs/v5.8/tools/index.html]]
+
 
 ### This project will be of interest to you ...
 * If you want to learn about IoT hardware, communication security protocols, and embedded systems development.
