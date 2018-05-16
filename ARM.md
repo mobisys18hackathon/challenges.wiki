@@ -3,14 +3,36 @@
 ## Background
 
 <img src="https://github.com/mobisys18hackathon/challenges/blob/master/img/logo-arm.png" width="150" img align="right">
-TLS and DTLS are widely deployed security protocols. With the increasing number of security vulnerabilities found with Internet of Things (IoT) devices TLS / DTLS are now frequently incorporated into those devices. When used incorrectly, TLS/DTLS can be inefficient.
+TLS and DTLS are widely deployed security protocols. Because of the increasing number of security vulnerabilities found in Internet of Things (IoT) devices, the TLS and DTLS protocols are now frequently incorporated into those devices. But when used incorrectly, TLS/DTLS can be inefficient. One common problem with IoT devices, which sleep for extended periods to lower their power consumption, is breaking an ongoing DTLS communication.
 
 ## Your challenge
-In this hackathon we will work on extensions for making a DTLS library, namely Mbed TLS, more efficient by extending it with the so-called Connection ID extension. This extension is currently being developed in the IETF TLS working group. This code will be run on an Arm-based microcontroller. In this project you will learn about IoT hardware, communication security protocols, and embedded systems development. 
+In this hackathon we will work on making Datagram Transport Layer Security (DTLS) more efficient by using the Connection ID extension. This new extension is currently being developed in the IETF TLS working group. 
+
+Your code will run on an Arm-based microcontroller and should switch IP addresses and ports through a Network Address Translator (NAT) without impacting the DTLS communication. We will use an open source, embedded DTLS/TLS library called Mbed TLS. 
+ 
 
 The relevant resources can be found at:
-* [[https://github.com/ARMmbed/mbedtls]]
-* [[https://tools.ietf.org/html/draft-ietf-tls-dtls-connection-id-00]]
+* Mbed TLS library: [[https://github.com/ARMmbed/mbedtls]]
+* IETF Connection ID draft [[https://tools.ietf.org/html/draft-ietf-tls-dtls-connection-id]]
+* Mbed TLS webinar: [[http://www2.keil.com/mbed/mbedtls]]
+
+### Tools and hardware used
+
+We will use the Arm-enabled developer board FRDM-K64F. 
+* [[https://os.mbed.com/platforms/FRDM-K64F/]]
+
+We will also use the professional development environment, Arm Keil uVision 5. 
+* [[http://www2.keil.com/mdk5/uvision/]]
+
+For those who prefer different development environments, we also offer Mbed CLI, the Mbed Online Compiler, and Mbed Studio. 
+* [[https://os.mbed.com/docs/v5.8/tools/index.html]]
+
+### This project will be of interest to you ...
+* If you want to learn about IoT hardware, communication security protocols, and embedded systems development.
+* If you want to gain more experience with one of the most widely deployed internet security protocols. 
+* If you want to play around with security code. 
+* If you want to take hardware home. 
+
 
 ## About ARM Mbed
 
